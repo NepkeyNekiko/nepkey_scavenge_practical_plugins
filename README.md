@@ -1,7 +1,8 @@
 # nepkey_scavenge_practical_plugins
 
-~~我 拉 的 💩~~
-✅适合 Scavenge 模式的一些实用性插件。
+##~~我 拉 的 💩~~
+
+##✅适合 Scavenge 模式的一些实用性插件。
 
 ## 注意事项
 
