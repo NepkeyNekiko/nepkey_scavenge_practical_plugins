@@ -2,19 +2,17 @@
 
 解决 Scavenge 模式下，不换图就不会随机化 SI 起始索引的问题（即允许每回合的第一波 SI 配置随机化）。
 
+## 外部依赖
+
+无
+
 ## 安装
 
-将本文件夹下的 `left4dead2` 覆盖到服务器根目录即可。
-
+- 共2个文件
 ```
-left4dead2/addons/sourcemod/scripting/  scavenge_si_first_slot_random.sp
 left4dead2/addons/sourcemod/gamedata/   scavenge_si_first_slot_random.txt
 left4dead2/addons/sourcemod/plugins/    scavenge_si_first_slot_random.smx
 ```
-
-`smx` 使用 SourceMod 1.11 编译。
-
-依赖 gamedata，通过 `LoadFromAddress` / `StoreToAddress` 直接读写 `CDirector` 的 `m_iInfectedFirstSlot`。
 
 ## ConVars
 
