@@ -10,8 +10,8 @@
 
 - 共2个文件
 ```
-left4dead2/addons/sourcemod/gamedata/   scavenge_si_first_slot_random.txt
-left4dead2/addons/sourcemod/plugins/    scavenge_si_first_slot_random.smx
+left4dead2/addons/sourcemod/gamedata/scavenge_si_first_slot_random.txt
+left4dead2/addons/sourcemod/plugins/scavenge_si_first_slot_random.smx
 ```
 
 ## ConVars
