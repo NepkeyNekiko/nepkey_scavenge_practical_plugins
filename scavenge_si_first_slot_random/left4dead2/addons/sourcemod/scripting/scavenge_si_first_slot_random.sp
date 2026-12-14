@@ -33,7 +33,7 @@ public void OnPluginStart()
 
 	delete hConfig;
 
-	// 0 = 禁用, 1 = 在每回合的上半场更改, 2 = 只在比赛结束时更改
+	// 0 = 禁用；1 = 在每回合的上半场开始前更改；2 = 只在比赛结束，要重赛前更改
 	g_cvPluginMode = CreateConVar("scavenge_si_first_slot_random_mode", "1", "0 = disabled, 1 = the first half of each round, 2 = only at the end of the match");
 	g_cvDebug	   = CreateConVar("scavenge_si_first_slot_random_debug", "0");
 
@@ -54,7 +54,7 @@ Action CMD_SetSIFirstSlot(int a)
 	{
 		int value = GetCmdArgInt(1);
 		SetInfectedFirstSlot(value, false);
-		SetInfectedFirstSlot();
+		PrintDebugInfo();
 	}
 	return Plugin_Handled;
 }
