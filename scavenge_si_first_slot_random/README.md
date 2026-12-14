@@ -23,6 +23,6 @@ left4dead2/addons/sourcemod/plugins/scavenge_si_first_slot_random.smx
 
 ## 命令
 
-| 命令 | 说明 |
-| --- | --- |
-| `sm_set_si_first_slot [值]` | 立即设置 SI 起始索引，不填参数则随机取 1~6 |
+| 命令 | 说明 | 类型 |
+| --- | --- | --- |
+| `sm_set_si_first_slot [值]` | 立即设置 SI 起始索引，不填参数则随机取 1~6 | ServerCommand |
