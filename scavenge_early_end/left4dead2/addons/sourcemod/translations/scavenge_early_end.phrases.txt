@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"chi"	"{green}[{blue}提前结束{green}] "
+		"en"	"{green}[{blue}Early End{green}] "
+	}
+	"EarlyType1"
+	{
+		"chi"	"{default}下半场的生还者团队已{green}超时{default}。"
+		"en"	"{default}The survivor team in the second half has {green}exceeded the first half's time{default}."
+	}
+	"EarlyType2"
+	{
+		"chi"	"{default}分数相同且下半场的生还者团队用时{green}更短{default}。"
+		"en"	"{default}The second half {green}took less time {default}than the first half."
+	}
+	"EarlyType3"
+	{
+		"chi"	"{default}下半场的生还者团队存活时间{green}更长{default}。"
+		"en"	"{default}The survivor team {green}survived longer {default}in the second half than in the first half."
+	}
+}
