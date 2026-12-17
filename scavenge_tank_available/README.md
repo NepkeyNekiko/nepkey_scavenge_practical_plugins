@@ -6,11 +6,7 @@
 
 - DHooks（SourceMod 1.11 及以上版本已自带）
 - left4dhooks
-- colors
 - builtinvotes
-- l4d2util
-- l4d2lib（可选）
-- readyup（可选，用于在准备面板显示目标分数）
 
 ## 安装
 
