@@ -1,0 +1,85 @@
+"TankDatas"
+{
+	"c1m4_atrium"
+	{
+		"tankpos" "-3520 -3300 854.03"
+		// "minscore" "5"
+		// "maxscore" "15"
+	}
+	"c2m1_highway"
+	{
+		"tankpos" "2215 2973 -87"
+	}
+	"c3m1_plankcountry"
+	{
+		"tankpos" "763 7435 62"
+	}
+	"c4m1_milltown_a"
+	{
+		"tankpos" "-3164 8116 393"
+	}
+	"c4m2_sugarmill_a"
+	{
+		"tankpos" "1613 -6290 550.28"
+	}
+	"c4m3_sugarmill_b"
+	{
+		"tankpos" "2457 -3755 400.92"
+	}
+	"c5m2_park"
+	{
+		"tankpos" "-8236 -649 -193.97"
+	}
+	"c6m1_riverbank"
+	{
+		"tankpos" "1875 -278 658.85"
+	}
+	"c6m2_bedlam"
+	{
+		"tankpos" "288 2743 398.03"
+	}
+	"c6m3_port"
+	{
+		"tankpos" "-962 548 414.03"
+	}
+	"c7m1_docks"
+	{
+		"tankpos" "3394 1615 574.03"
+	}
+	"c7m2_barge"
+	{
+		"tankpos" "-2945 1880 190.03"
+	}
+	"c8m1_apartment"
+	{
+		"tankpos" "2671 2789 766.03"
+	}
+	"c8m5_rooftop"
+	{
+		"tankpos" "7280 8665 5822"
+	}
+	"c9m1_alleys"
+	{
+		"tankpos" "-2269 -9270 516.30"
+	}
+	"c10m3_ranchhouse"
+	{
+		"tankpos" "-8969 -488 33.07"
+	}
+	"c11m4_terminal"
+	{
+		"tankpos" "2715 3197 510.03"
+	}
+	"c12m5_cornfield"
+	{
+		"tankpos" "7560 2766 1064.37"
+	}
+	"c14m1_junkyard"
+	{
+		"tankpos" "-2758 4681 658.31"
+	}
+	"c14m2_lighthouse"
+	{
+		"tankpos" "-4733 2390 1422.98"
+	}
+}

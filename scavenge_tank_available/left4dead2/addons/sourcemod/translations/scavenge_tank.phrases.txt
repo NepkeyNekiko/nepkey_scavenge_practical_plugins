@@ -1,0 +1,43 @@
+"Phrases"
+{
+	"TagA"
+	{
+		"en"		"{default}<{red}No Rush{default}>"
+	}
+	"TagB"
+	{
+		"en"		"{default}<{olive}Tank Scav{default}>"
+	}
+	"FreezePoint"
+	{
+		"chi"		"{red}Tank{default}已生成，{green}锁定{default}场上得分！"
+		"en"		"{red}Tank{default}in play, points {green}locked{default}!"
+	}
+	"UnfreezePoint"
+	{
+		"chi"		"场上得分已{green}解锁{default}。"
+		"en"		"Points have been {green}unlocked{default}."
+	}
+	"TankBroadcast"
+	{
+		"#format"	"{1:d}"
+		"chi"		"{green}{1} {default}桶"
+		"en"		"{green}{1} {default}points"
+	}
+	"RefuseRequest"
+	{
+		"chi"		"你不能在下半场发起此投票。"
+		"en"		"This vote is unavailable during the second half of the round."
+	}
+	"Useage"
+	{
+		"chi"		"{green}用法：{default}sm_voteboss/sm_votetank <Num> | {green}例如：{default}sm_voteboss 10"
+		"en"		"{green}Useage: {default}sm_voteboss/sm_votetank <Num> |{green}e.g., {default}sm_voteboss 10"
+	}
+	"SetTankPoint"
+	{
+		"#format"	"{1:N},{2:d}"
+		"chi"		"{olive}{1} {green}发起投票：{default}将出克桶数设置为{green}{2}{default}？"
+		"en"		"{olive}{1} {green} called a vote: {default}Set Tank spawn points to {green}{2}{default}?"
+	}
+}
