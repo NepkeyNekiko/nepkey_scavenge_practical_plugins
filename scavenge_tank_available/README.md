@@ -41,6 +41,6 @@ left4dead2/addons/sourcemod/data/scavenge_tanks.txt
 
 - 键值说明
 - `tankpos`：Tank生成坐标，缺失或为零向量该地图将不会产生Tank
-- `maxscore` / `minscore`：目标桶数的上限与下限值，省略时分别取 `原地图目标桶数 * 0.7(向上取整)` 和 `3`
+- `maxscore` / `minscore`：目标桶数的上限与下限，省略时分别取 `原地图目标桶数 * 0.7(向上取整)` 和 `3`
 
 
