@@ -40,7 +40,7 @@ left4dead2/addons/sourcemod/data/scavenge_tanks.txt
 `l4d2lib` / `confogl` 若加载有confogl，mapinfo.txt中 **存在的键值** 将拥有更高的覆盖优先级
 
 - 键值说明
-- `tankpos`：Tank生成坐标，缺失或为零向量该地图将不会产生Tank
+- `tankpos`：Tank生成坐标，缺失或为`{0.0,0.0,0.0}`时该地图将不会产生Tank
 - `maxscore` / `minscore`：目标桶数的上限与下限，缺失时使用默认值（70% / 3）
 
 
