@@ -33,7 +33,7 @@ left4dead2/addons/sourcemod/data/scavenge_tanks.txt
 | `sm_voteboss <数值>` | 上半场投票设置出克桶数 | Player Command |
 | `sm_votetank <数值>` | 同 `sm_voteboss` | Player Command |
 
-## 数据文件
+## 数据
 
 `data/scavenge_tanks.txt` 读取该文件，按配置预设Tank生成数据
 
