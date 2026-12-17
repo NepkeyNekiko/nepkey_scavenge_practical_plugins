@@ -37,7 +37,7 @@ left4dead2/addons/sourcemod/data/scavenge_tanks.txt
 
 `data/scavenge_tanks.txt` 读取该文件，按配置预设Tank生成数据
 
-`l4d2lib` / `confogl` 若加载有confogl，mapinfo.txt中的 **存在的键值** 将拥有更高的覆盖优先级
+`l4d2lib` / `confogl` 若加载有confogl，mapinfo.txt中 **存在的键值** 将拥有更高的覆盖优先级
 
 - 键值说明
 - `tankpos`：Tank生成坐标，缺失或为零向量该地图将不会产生Tank
